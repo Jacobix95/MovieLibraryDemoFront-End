@@ -3,6 +3,7 @@ import Navbar from './Navbar';
 import Home from './Home';
 import AddMovie from './AddMovie';
 import Login from './Login';
+import Registration from './Registration';
 import ViewAllMovies from './ViewAllMovies';
 import EditMovie from './EditMovie';
 
@@ -16,6 +17,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/add" element={<AddMovie />} />
             <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Registration />} />
             <Route path="/view" element={<ViewAllMovies />} />
             <Route path="/edit/:id" element={<EditMovie />} />
           </Routes>

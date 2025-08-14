@@ -26,7 +26,10 @@ const Navbar = () => {
         <Link to="/add">Add new movie</Link>
 
         {!isLoggedIn ? (
+          <>
           <Link to="/login">Log in</Link>
+          <Link to="/register">Register</Link>
+          </>
         ) : (
           <button onClick={handleLogout}>Log out</button>
         )}
